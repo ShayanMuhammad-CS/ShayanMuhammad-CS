@@ -1,6 +1,5 @@
 # 👋 Shayan Muhammad
 
-Junior Applied AI Engineer in Islamabad, Pakistan. Building AI agent tooling, developer workflows, and web applications.
 
 - 🔭 **Now:** Contributing to open-source AI agent runtimes and developer tools
 - 🔗 **Connect:** [🌐 Portfolio](https://shayanmuhammad-cs.github.io) · [✉️ Email](mailto:shayanmuhammad.cs@gmail.com) · [💼 LinkedIn](https://www.linkedin.com/in/shayan-muhammad-b871a027a) · [🐙 GitHub](https://github.com/ShayanMuhammad-CS) · [🤗 Hugging Face](https://huggingface.co/shayanmuhammad) · [📊 Kaggle](https://www.kaggle.com/shayanmuhammadai)
