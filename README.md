@@ -1,6 +1,6 @@
 # 👋 Shayan Muhammad
 
-**Applied AI & Agent Infrastructure Engineer** — building reliable MCP tooling, guarded agent workflows, and evaluation-backed systems. 📍 Islamabad, Pakistan.
+
 
 - 🎯 **Focus:** Model Context Protocol (MCP) interoperability & integrity · guardrailed agent runtimes · LLM observability & reliability
 - ✅ **Proof at a glance:** Merged PRs in [`murmury`](https://github.com/GianlucaBave/murmury/pull/228), [`SELLABLE`](https://github.com/HarshDubey23/SELLABLE/pull/465), [`fossasia/voxbento`](https://github.com/fossasia/voxbento/pull/1410), [`trafilatura`](https://github.com/adbar/trafilatura/pull/1007), and [`refined-github`](https://github.com/refined-github/refined-github/pull/10013) · **198 downloads** on the [MCPHunt agent-trace dataset](https://huggingface.co/datasets/shayanmuhammad/mcphunt-2604-27819-agent-trace) · **49 merged PRs** across internal engineering work at **Taleemabad** ([`Orenda-Project`](https://github.com/Orenda-Project))
